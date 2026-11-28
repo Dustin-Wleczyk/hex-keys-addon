@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="hexkeys_acceptance"
+version="1"
+displayName="Hex Keys Acceptance"
+[[dependencies.hexkeys_acceptance]]
+modId="hexkeys"
+type="required"
+versionRange="[0.1.6+26.3.1]"
+ordering="AFTER"
+side="SERVER"

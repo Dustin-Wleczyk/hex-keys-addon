@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/MoonlitJolteon/hex-keys-addon.git",
+  "pinned_revision": "6d5f8e3474fe292360dd5cc43118b4efb725f5f8",
+  "original_notice_files": {
+    "LICENSE.txt": "e83f82e1b5539e07f52cd55d0cbf48e4b743bc8e534ca1e5f70df87c64b120ee"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexkeys-0.1.6+26.3.1.dev.sha256-c968548de8ab.jar",
+  "reference_rc3_sha256": "c968548de8ab102c234150b16fa02d8a1665fa3530c8139a5008af874ed4a43e",
+  "upstream_author_attribution": "MoonlitJolteon (2024)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

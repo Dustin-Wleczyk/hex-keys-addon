@@ -1,0 +1,96 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexkeys:enter_the_mindscape",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexkeys:noetic_bookshelf"
+  },
+  "id": "hexcasting:patterns/great_spells/hexkeys_hexkeys_noetic_bookshelves",
+  "name": "hexkeys.entry.noetic_bookshelves",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:write_noetic_bookshelf",
+      "input": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.1.input",
+      "op_id": "hexkeys:write_noetic_bookshelf",
+      "output": "",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:get_noetic_bookshelf_ref",
+      "input": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.2.input",
+      "op_id": "hexkeys:get_noetic_bookshelf_ref",
+      "output": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.2.output",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:read_noetic_bookshelf",
+      "input": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.3.input",
+      "op_id": "hexkeys:read_noetic_bookshelf",
+      "output": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.3.output",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:concat_noetic_bookshelf",
+      "input": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.4.input",
+      "op_id": "hexkeys:concat_noetic_bookshelf",
+      "output": "",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:erase_noetic_bookshelf",
+      "input": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.5.input",
+      "op_id": "hexkeys:erase_noetic_bookshelf",
+      "output": "",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_noetic_bookshelves.5.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 502,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

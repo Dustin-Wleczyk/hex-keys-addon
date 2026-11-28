@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:bookshelf"
+  },
+  "id": "hexcasting:patterns/spells/hexkeys_hexkeys_mindscape",
+  "name": "hexkeys.entry.mindscape",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:library",
+      "input": "",
+      "op_id": "hexkeys:library",
+      "output": "",
+      "text": "guide.hexkeys.patterns.spells.hexkeys_mindscape.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexkeys.patterns.spells.hexkeys_mindscape.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 500,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

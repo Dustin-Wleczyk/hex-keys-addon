@@ -1,0 +1,28 @@
+plugins { id 'hex.acceptance' }
+version = '0.1.6+26.3.1'
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/java'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    compilerOptions.moduleName = 'hexkeys'
+    source(sourceSets.main.java)
+}
+dependencies {
+    compileOnly project('common')
+    compileOnly 'dev.munebase.dynamickeybinds:dynamickeybinds-neoforge:0.1.2.1+26.3.1.sha256-9c690e7fbbb1'
+}
+neoForge.mods.named('hexkeys') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+apply from: rootProject.file('gradle/guide-overlay.gradle')

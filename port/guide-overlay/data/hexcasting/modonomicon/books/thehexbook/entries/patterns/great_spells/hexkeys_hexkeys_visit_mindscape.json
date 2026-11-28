@@ -1,0 +1,68 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexkeys:enter_the_mindscape",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:bookshelf"
+  },
+  "id": "hexcasting:patterns/great_spells/hexkeys_hexkeys_visit_mindscape",
+  "name": "hexkeys.entry.visit_mindscape",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:create_library_key",
+      "input": "",
+      "op_id": "hexkeys:create_library_key",
+      "output": "guide.hexkeys.patterns.great_spells.hexkeys_visit_mindscape.0.output",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_visit_mindscape.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_visit_mindscape.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexkeys:visit_library",
+      "input": "guide.hexkeys.patterns.great_spells.hexkeys_visit_mindscape.2.input",
+      "op_id": "hexkeys:visit_library",
+      "output": "",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_visit_mindscape.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexkeys:enter_the_mindscape",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "text": "guide.hexkeys.patterns.great_spells.hexkeys_visit_mindscape.3.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 500,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}
