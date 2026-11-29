@@ -14,7 +14,7 @@ tasks.named('compileKotlin') {
 }
 dependencies {
     compileOnly project('common')
-    compileOnly 'dev.munebase.dynamickeybinds:dynamickeybinds-neoforge:0.1.2.1+26.3.1.sha256-9c690e7fbbb1'
+    compileOnly 'dev.munebase.dynamickeybinds:dynamickeybinds-neoforge:0.1.2.1+26.3.1.r34.c70b8f5d7fd4'
 }
 neoForge.mods.named('hexkeys') { sourceSet commonSources }
 tasks.named('jar', Jar) {
